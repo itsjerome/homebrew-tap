@@ -7,7 +7,7 @@ cask "finder-path-bar" do
   desc "Copy selected paths and navigate to files and folders in Finder"
   homepage "https://github.com/itsjerome/finder-path-bar"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "FinderPathBar.app"
 end
